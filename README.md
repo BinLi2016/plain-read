@@ -13,13 +13,17 @@ Chrome extension for reading English on the web. Select a **word**, **phrase**, 
 
 ## Install (developer mode)
 
-1. Open Chrome → `chrome://extensions`
-2. Enable **Developer mode**
-3. Click **Load unpacked**
-4. Select this folder: `F:\projects\plain-read`
-5. Click the **puzzle piece** (Extensions) in Chrome’s toolbar → find **PlainRead** → click the **pin** icon so it stays visible
-6. Click the PlainRead icon → **Open settings**
-6. Add your API key and save
+1. Clone or download this repository:
+   ```bash
+   git clone https://github.com/BinLi2016/plain-read.git
+   ```
+2. Open Chrome → `chrome://extensions`
+3. Enable **Developer mode**
+4. Click **Load unpacked**
+5. Select the **`plain-read`** folder (the one that contains `manifest.json`)
+6. Click the **puzzle piece** (Extensions) in Chrome’s toolbar → find **PlainRead** → click the **pin** icon so it stays visible
+7. Click the PlainRead icon → **Open settings**
+8. Add your API key and save
 
 ## Settings
 
