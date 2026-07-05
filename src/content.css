@@ -1,0 +1,112 @@
+#plainread-toolbar,
+#plainread-panel {
+  all: initial;
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  color: #111827;
+  box-sizing: border-box;
+}
+
+#plainread-toolbar {
+  position: absolute;
+  z-index: 2147483646;
+  display: flex;
+  gap: 4px;
+  padding: 4px;
+  border-radius: 10px;
+  background: #111827;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.18);
+}
+
+#plainread-toolbar button {
+  all: unset;
+  cursor: pointer;
+  font-size: 12px;
+  font-weight: 600;
+  line-height: 1;
+  padding: 8px 10px;
+  border-radius: 8px;
+  color: #f9fafb;
+}
+
+#plainread-toolbar button:hover {
+  background: rgba(255, 255, 255, 0.12);
+}
+
+#plainread-toolbar button[data-action="close"] {
+  padding-inline: 8px;
+  opacity: 0.8;
+}
+
+#plainread-panel {
+  position: fixed;
+  z-index: 2147483647;
+  width: min(380px, calc(100vw - 32px));
+  max-height: min(60vh, 520px);
+  display: flex;
+  flex-direction: column;
+  border-radius: 14px;
+  overflow: hidden;
+  background: #ffffff;
+  border: 1px solid #e5e7eb;
+  box-shadow: 0 16px 40px rgba(0, 0, 0, 0.16);
+}
+
+.plainread-panel-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 12px 12px 10px;
+  background: #f9fafb;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.plainread-panel-header strong {
+  font-size: 13px;
+}
+
+.plainread-panel-actions {
+  display: flex;
+  gap: 4px;
+}
+
+.plainread-panel-actions button,
+#plainread-panel button {
+  all: unset;
+  cursor: pointer;
+  font-size: 12px;
+  font-weight: 600;
+  padding: 6px 8px;
+  border-radius: 8px;
+  color: #374151;
+}
+
+.plainread-panel-actions button:hover {
+  background: #e5e7eb;
+}
+
+.plainread-selection {
+  padding: 10px 14px 0;
+  font-size: 12px;
+  line-height: 1.5;
+  color: #6b7280;
+  font-style: italic;
+  word-break: break-word;
+}
+
+.plainread-body {
+  padding: 10px 14px 14px;
+  font-size: 14px;
+  line-height: 1.6;
+  overflow: auto;
+  white-space: pre-wrap;
+  word-break: break-word;
+}
+
+.plainread-body.is-loading {
+  color: #6b7280;
+}
+
+.plainread-body.is-error {
+  color: #b91c1c;
+}
